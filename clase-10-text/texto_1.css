@@ -1,0 +1,61 @@
+/*
+Requerimientos de estilo ejercicio 1: body
+*/
+
+body {
+  color: #000;
+  font-family: Arial, sans-serif;
+  font-size: 0.9em;
+  line-height: 1.4em;
+}
+/*
+Requerimientos de estilo ejercicio 2: h2 de .articulo
+*/
+
+.articulo h2 {
+  color: #cc6600;
+  font-size: 1.6em;
+  line-height: 1.2;
+}
+
+/*
+Requerimientos de estilo ejercicio 3: #menu
+*/
+#menu a {
+  color: white;
+  font-size: 1.3em;
+}
+#menu {
+  background-color: blue;
+}
+/*
+Requerimientos de estilo ejercicio 4: tamaño de #lateral, color de la fecha de cada noticia
+*/
+#lateral {
+  font-size: 0.9em;
+}
+#noticias .fecha {
+  color: #999;
+}
+/*
+Requerimientos de estilo ejercicio 5: color de h3 de #noticias
+*/
+#noticias h3 a {
+  color: #003366;
+}
+/*
+Requerimientos de estilo ejercicio 6: color de texto y enlaces de #publicidad
+*/
+#publicidad {
+  color: #555;
+}
+
+#publicidad a {
+  color: #cc6600;
+}
+/*
+Requerimientos de estilo ejercicio 7: color en enlaces de .articulo 
+*/
+.articulo a {
+  color: #cc6600;
+}
